@@ -110,11 +110,13 @@ body{
     bottom: 12%;
     color: #fff;
     z-index: 3;
+     font-family:"Playfair Display", serif;
 }
 
 .hero-job h5 {
     margin: 0;
     font-size: clamp(20px, 2.4vw, 34px);
+   
 }
 
 .hero-job em {
